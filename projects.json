@@ -533,6 +533,31 @@
    ]
   },
   {
+   "id": "dstar-map",
+   "title": "D-STAR Map",
+   "category": "radio",
+   "status": "live",
+   "started": "2026-11",
+   "retired": null,
+   "tagline": "A live world map of D-STAR reflector traffic, showing who is in which reflector room and roughly where they are.",
+   "body": "It polls REF and XLX reflector dashboards and the dstarusers.org feed, works out which module each\nstation is linked to, and draws great-circle arcs from stations to their reflectors. Rooms are ranked\nby activity, beside a live key-up feed and a callsign search. Locations are never finer than a\n4-character grid square, taken from FCC licence data in the US and the country centre elsewhere. It's\na small stdlib-only Python service with SQLite, and the page itself is private.",
+   "stack": [
+    "Python",
+    "SQLite",
+    "Leaflet",
+    "Docker"
+   ],
+   "links": [],
+   "upstream": null,
+   "last_activity": "2026-11-29",
+   "images": [
+    {
+     "src": "shots/dstar-map-1.webp",
+     "caption": "An hour of reflector traffic, coloured by where each station is (example callsigns hidden)"
+    }
+   ]
+  },
+  {
    "id": "flipper-repeater",
    "title": "Flipper repeater controller",
    "category": "devices",
