@@ -21,9 +21,9 @@
 <p class="intro">Things I&#x27;ve built with AI as a co-pilot: radios and SDR tools, firmware, games, a family assistant and a lot of small utilities. This page rebuilds itself every day from the projects on my machines, so it stays current even when I lose track.</p>
 <dl class="stats">
 <div><dt>Projects</dt><dd>44</dd></div>
-<div><dt>Live</dt><dd>17</dd></div>
+<div><dt>Live</dt><dd>18</dd></div>
 <div><dt>In progress</dt><dd>4</dd></div>
-<div><dt>Paused or done</dt><dd>18</dd></div>
+<div><dt>Paused or done</dt><dd>17</dd></div>
 <div><dt>Retired</dt><dd>5</dd></div>
 </dl>
 <p class="rebuilt">Rebuilt automatically · <time datetime="2026-11-30">30 Nov 2026</time></p>
@@ -217,17 +217,18 @@ csv import. app store preparation is paused.
 <details><summary>More</summary><div class="more"><p>SwiftUI with a GPU waterfall and spectrum and seven full-screen visualisers. WFM (stereo and RDS), NFM, AM and SSB demodulation runs on Accelerate, with noise reduction, CTCSS/DCS tone squelch, a scanner over bookmark groups, squelch-triggered recording, two VFOs inside one passband and CHIRP CSV import. App Store preparation is paused.</p></div></details>
 
 </div></article>
-<article class="card cat-radio has-thumb" id="p-ft8-station" data-category="radio" data-status="paused" data-search="ft8 receive station &amp; live map a receive-only ft8 station that hopped bands around the clock and plotted every decode on a live map. an hf loop and an rtl-sdr fed sdr++ and wsjt-x. a band-hopper followed a day/night plan on ft8
-period boundaries, and a watchdog relaunched the chain when the dongle disappeared. a small
-stdlib-only python app turned wsjt-x&#x27;s udp feed into a leaflet map with great-circle paths, licence
-lookups and server-sent events, and spots went to psk reporter. paused in november 2026.
- python sdr++ wsjt-x hamlib leaflet sqlite">
+<article class="card cat-radio has-thumb" id="p-ft8-station" data-category="radio" data-status="live" data-search="ft8 receive station &amp; live map a receive-only ft8 station that hops bands around the clock and plots every decode on a live map. an hf loop feeds a networked sdr server, and a hidden sdr++ and wsjt-x decode from it. a band-hopper
+picks bands on ft8 period boundaries from propagation conditions and each band&#x27;s measured yield, and
+a watchdog restarts the chain when the audio goes silent. a small stdlib-only python app turns wsjt-x&#x27;s
+udp feed into a leaflet map with great-circle paths, licence lookups and server-sent events, and spots
+go to psk reporter.
+ python sdr++ wsjt-x hamlib spyserver leaflet sqlite">
 <button class="thumb fit-cover" type="button" data-gallery="[{&quot;src&quot;: &quot;shots/ft8-station-1.webp&quot;, &quot;w&quot;: 1260, &quot;h&quot;: 900, &quot;caption&quot;: &quot;Every station the receiver decoded, coloured by band (world view; the receiver&#x27;s own marker is hidden)&quot;}]" aria-label="View images of FT8 receive station &amp; live map"><img src="shots/ft8-station-1-t.webp" alt="Every station the receiver decoded, coloured by band (world view; the receiver&#x27;s own marker is hidden)" width="720" height="514" loading="lazy" decoding="async"></button><div class="card-body">
-<div class="card-head"><h3><a href="#p-ft8-station">FT8 receive station &amp; live map</a></h3><span class="status s-paused">Paused</span></div>
-<p class="tagline">A receive-only FT8 station that hopped bands around the clock and plotted every decode on a live map.</p>
+<div class="card-head"><h3><a href="#p-ft8-station">FT8 receive station &amp; live map</a></h3><span class="status s-live">Live</span></div>
+<p class="tagline">A receive-only FT8 station that hops bands around the clock and plots every decode on a live map.</p>
 <p class="meta"><span>Since Sep 2026</span></p>
-<ul class="stack"><li>Python</li><li>SDR++</li><li>WSJT-X</li><li>Hamlib</li><li>Leaflet</li><li>SQLite</li></ul>
-<details><summary>More</summary><div class="more"><p>An HF loop and an RTL-SDR fed SDR++ and WSJT-X. A band-hopper followed a day/night plan on FT8 period boundaries, and a watchdog relaunched the chain when the dongle disappeared. A small stdlib-only Python app turned WSJT-X&#x27;s UDP feed into a Leaflet map with great-circle paths, licence lookups and server-sent events, and spots went to PSK Reporter. Paused in November 2026.</p></div></details>
+<ul class="stack"><li>Python</li><li>SDR++</li><li>WSJT-X</li><li>Hamlib</li><li>SpyServer</li><li>Leaflet</li><li>SQLite</li></ul>
+<details><summary>More</summary><div class="more"><p>An HF loop feeds a networked SDR server, and a hidden SDR++ and WSJT-X decode from it. A band-hopper picks bands on FT8 period boundaries from propagation conditions and each band&#x27;s measured yield, and a watchdog restarts the chain when the audio goes silent. A small stdlib-only Python app turns WSJT-X&#x27;s UDP feed into a Leaflet map with great-circle paths, licence lookups and server-sent events, and spots go to PSK Reporter.</p></div></details>
 
 </div></article></div><div class="grid"><article class="card cat-radio" id="p-bf-f8hp-pro" data-category="radio" data-status="done" data-search="handheld radio programming a scripted channel plan and a native-linux firmware flash for a btech bf-f8hp pro. rather than typing hundreds of channels into chirp, scripts regenerate them from sources (repeater
 lists, faa airband frequencies, noaa weather, railroad channels) into fixed 100-channel zones, then
