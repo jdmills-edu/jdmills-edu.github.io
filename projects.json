@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-18",
+ "generated": "2026-11-30",
  "projects": [
   {
    "id": "lanterns-of-selvane",
@@ -20,7 +20,7 @@
    ],
    "links": [],
    "upstream": null,
-   "last_activity": "2026-11-18",
+   "last_activity": "2026-11-30",
    "images": [
     {
      "src": "shots/lanterns-of-selvane-1.webp",
@@ -343,7 +343,7 @@
    ],
    "links": [],
    "upstream": null,
-   "last_activity": "2026-09-24",
+   "last_activity": "2026-11-22",
    "images": []
   },
   {
@@ -363,7 +363,7 @@
    ],
    "links": [],
    "upstream": null,
-   "last_activity": "2026-11-16",
+   "last_activity": "2026-11-23",
    "images": [
     {
      "src": "shots/sdr-noise-reduction-1.webp",
@@ -389,7 +389,7 @@
    ],
    "links": [],
    "upstream": null,
-   "last_activity": "2026-11-09",
+   "last_activity": "2026-11-22",
    "images": [
     {
      "src": "shots/nanovna-toolkit-1.webp",
@@ -852,7 +852,7 @@
    ],
    "links": [],
    "upstream": null,
-   "last_activity": "2026-11-16",
+   "last_activity": "2026-11-29",
    "images": [
     {
      "src": "shots/talk-to-the-cat-1.webp",
@@ -1018,7 +1018,7 @@
    ],
    "links": [],
    "upstream": null,
-   "last_activity": "2026-11-18",
+   "last_activity": "2026-11-30",
    "images": []
   },
   {
@@ -1084,13 +1084,35 @@
    ],
    "links": [],
    "upstream": null,
-   "last_activity": "2026-11-17",
+   "last_activity": "2026-11-20",
    "images": [
     {
      "src": "shots/project-index-1.webp",
      "caption": "This page"
     }
    ]
+  },
+  {
+   "id": "flipper-dstar-hotspot",
+   "title": "Flipper dstar hotspot",
+   "category": "tools",
+   "status": "active",
+   "started": "2026-11",
+   "retired": null,
+   "tagline": "D-STAR hotspot and monitor on the Flipper Zero's own radio: MMDVM modem over USB for Pi-Star, WPSD or Linux",
+   "body": "",
+   "stack": [
+    "C"
+   ],
+   "links": [
+    {
+     "label": "Source",
+     "url": "https://github.com/jdmills-edu/flipper-dstar-hotspot"
+    }
+   ],
+   "upstream": null,
+   "last_activity": "2026-11-30",
+   "images": []
   }
  ],
  "use_cases": [
