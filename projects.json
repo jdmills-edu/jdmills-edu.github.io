@@ -460,7 +460,7 @@
   {
    "id": "flipper-morse-beacon",
    "title": "Morse Beacon for Flipper Zero",
-   "category": "devices",
+   "category": "radio",
    "status": "done",
    "started": "2026-09",
    "retired": null,
@@ -491,6 +491,44 @@
     {
      "src": "shots/flipper-morse-beacon-3.webp",
      "caption": "Main menu"
+    }
+   ]
+  },
+  {
+   "id": "flipper-dstar-hotspot",
+   "title": "D-STAR Hotspot for Flipper Zero",
+   "category": "radio",
+   "status": "active",
+   "started": "2026-11",
+   "retired": null,
+   "tagline": "A Flipper Zero app that turns its own radio into a D-STAR hotspot for reaching reflectors, or a monitor that shows who's talking.",
+   "body": "The Flipper's sub-GHz radio sends and receives D-STAR voice on 70 cm, and its USB port speaks the\nMMDVM modem protocol, so Pi-Star or a Linux PC can drive it like a commercial hotspot board. With\nnothing plugged in it's a monitor. A setup wizard picks a frequency the firmware allows and walks\nthrough a test transmission. It works on air with a D-STAR handheld, on official and custom\nfirmware, and has linked to XRF, XLX and REF reflectors.",
+   "stack": [
+    "C",
+    "Flipper SDK",
+    "CC1101",
+    "MMDVM protocol"
+   ],
+   "links": [
+    {
+     "label": "Source",
+     "url": "https://github.com/jdmills-edu/flipper-dstar-hotspot"
+    }
+   ],
+   "upstream": null,
+   "last_activity": "2026-11-30",
+   "images": [
+    {
+     "src": "shots/flipper-dstar-hotspot-1.webp",
+     "caption": "D-STAR Hotspot"
+    },
+    {
+     "src": "shots/flipper-dstar-hotspot-2.webp",
+     "caption": "Monitor mode, waiting for a signal"
+    },
+    {
+     "src": "shots/flipper-dstar-hotspot-3.webp",
+     "caption": "Setup wizard, picking a frequency"
     }
    ]
   },
@@ -1084,35 +1122,13 @@
    ],
    "links": [],
    "upstream": null,
-   "last_activity": "2026-11-20",
+   "last_activity": "2026-11-30",
    "images": [
     {
      "src": "shots/project-index-1.webp",
      "caption": "This page"
     }
    ]
-  },
-  {
-   "id": "flipper-dstar-hotspot",
-   "title": "Flipper dstar hotspot",
-   "category": "tools",
-   "status": "active",
-   "started": "2026-11",
-   "retired": null,
-   "tagline": "D-STAR hotspot and monitor on the Flipper Zero's own radio: MMDVM modem over USB for Pi-Star, WPSD or Linux",
-   "body": "",
-   "stack": [
-    "C"
-   ],
-   "links": [
-    {
-     "label": "Source",
-     "url": "https://github.com/jdmills-edu/flipper-dstar-hotspot"
-    }
-   ],
-   "upstream": null,
-   "last_activity": "2026-11-30",
-   "images": []
   }
  ],
  "use_cases": [
