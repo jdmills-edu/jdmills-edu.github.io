@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "projects": [
   {
    "id": "lanterns-of-selvane",
@@ -20,7 +20,7 @@
    ],
    "links": [],
    "upstream": null,
-   "last_activity": "2026-12-03",
+   "last_activity": "2026-12-04",
    "images": [
     {
      "src": "shots/lanterns-of-selvane-1.webp",
@@ -517,7 +517,7 @@
     }
    ],
    "upstream": null,
-   "last_activity": "2026-11-30",
+   "last_activity": "2026-12-04",
    "images": [
     {
      "src": "shots/flipper-dstar-hotspot-1.webp",
@@ -890,7 +890,7 @@
     "name": "CleanYourTV",
     "url": "https://github.com/Gathin23/CleanYourTV"
    },
-   "last_activity": "2026-11-15",
+   "last_activity": "2026-12-03",
    "images": [
     {
      "src": "shots/tv-launcher-1.webp",
@@ -1082,7 +1082,7 @@
    ],
    "links": [],
    "upstream": null,
-   "last_activity": "2026-11-30",
+   "last_activity": "2026-12-04",
    "images": []
   },
   {
@@ -1148,7 +1148,7 @@
    ],
    "links": [],
    "upstream": null,
-   "last_activity": "2026-11-30",
+   "last_activity": "2026-12-03",
    "images": [
     {
      "src": "shots/project-index-1.webp",
