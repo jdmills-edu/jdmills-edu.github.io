@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "projects": [
   {
    "id": "lanterns-of-selvane",
@@ -20,7 +20,7 @@
    ],
    "links": [],
    "upstream": null,
-   "last_activity": "2026-12-09",
+   "last_activity": "2026-12-10",
    "images": [
     {
      "src": "shots/lanterns-of-selvane-1.webp",
@@ -62,7 +62,7 @@
    ],
    "links": [],
    "upstream": null,
-   "last_activity": "2026-09-30",
+   "last_activity": "2026-12-10",
    "images": [
     {
      "src": "shots/creature-pipeline-1.webp",
@@ -1082,7 +1082,7 @@
    ],
    "links": [],
    "upstream": null,
-   "last_activity": "2026-12-09",
+   "last_activity": "2026-12-10",
    "images": []
   },
   {
@@ -1148,7 +1148,7 @@
    ],
    "links": [],
    "upstream": null,
-   "last_activity": "2026-12-08",
+   "last_activity": "2026-12-09",
    "images": [
     {
      "src": "shots/project-index-1.webp",
