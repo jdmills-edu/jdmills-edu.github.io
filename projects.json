@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "projects": [
   {
    "id": "lanterns-of-selvane",
@@ -20,7 +20,7 @@
    ],
    "links": [],
    "upstream": null,
-   "last_activity": "2026-12-13",
+   "last_activity": "2026-12-14",
    "images": [
     {
      "src": "shots/lanterns-of-selvane-1.webp",
@@ -1082,7 +1082,7 @@
    ],
    "links": [],
    "upstream": null,
-   "last_activity": "2026-12-10",
+   "last_activity": "2026-12-14",
    "images": []
   },
   {
@@ -1148,13 +1148,35 @@
    ],
    "links": [],
    "upstream": null,
-   "last_activity": "2026-12-09",
+   "last_activity": "2026-12-13",
    "images": [
     {
      "src": "shots/project-index-1.webp",
      "caption": "This page"
     }
    ]
+  },
+  {
+   "id": "gps-speedometer",
+   "title": "Gps speedometer",
+   "category": "tools",
+   "status": "active",
+   "started": "2026-12",
+   "retired": null,
+   "tagline": "GPS speedometer web app",
+   "body": "",
+   "stack": [
+    "Swift"
+   ],
+   "links": [
+    {
+     "label": "Source",
+     "url": "https://github.com/jdmills-edu/gps-speedometer"
+    }
+   ],
+   "upstream": null,
+   "last_activity": "2026-12-14",
+   "images": []
   }
  ],
  "use_cases": [
