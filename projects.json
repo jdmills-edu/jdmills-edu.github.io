@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "projects": [
   {
    "id": "lanterns-of-selvane",
@@ -1082,7 +1082,7 @@
    ],
    "links": [],
    "upstream": null,
-   "last_activity": "2026-12-20",
+   "last_activity": "2026-12-21",
    "images": []
   },
   {
@@ -1148,7 +1148,7 @@
    ],
    "links": [],
    "upstream": null,
-   "last_activity": "2026-12-19",
+   "last_activity": "2026-12-20",
    "images": [
     {
      "src": "shots/project-index-1.webp",
