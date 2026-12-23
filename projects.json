@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "projects": [
   {
    "id": "lanterns-of-selvane",
@@ -390,7 +390,7 @@
    ],
    "links": [],
    "upstream": null,
-   "last_activity": "2026-11-22",
+   "last_activity": "2026-12-23",
    "images": [
     {
      "src": "shots/nanovna-toolkit-1.webp",
@@ -916,7 +916,7 @@
    ],
    "links": [],
    "upstream": null,
-   "last_activity": "2026-11-29",
+   "last_activity": "2026-12-23",
    "images": [
     {
      "src": "shots/talk-to-the-cat-1.webp",
@@ -1082,7 +1082,7 @@
    ],
    "links": [],
    "upstream": null,
-   "last_activity": "2026-12-22",
+   "last_activity": "2026-12-23",
    "images": []
   },
   {
@@ -1148,7 +1148,7 @@
    ],
    "links": [],
    "upstream": null,
-   "last_activity": "2026-12-21",
+   "last_activity": "2026-12-22",
    "images": [
     {
      "src": "shots/project-index-1.webp",
