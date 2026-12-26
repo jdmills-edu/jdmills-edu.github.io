@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Cat's Whisker</title>
+<meta name="description" content="Learn Morse code by ear. Alien cats are landing, each one sending a word. Copy it before they touch down.">
+<meta name="theme-color" content="#16143a">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Cat's Whisker">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="icon-192.png?v=1" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=1">
+<link rel="manifest" href="manifest.webmanifest?v=1">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cat's Whisker">
+<meta property="og:description" content="Learn Morse code by ear. Copy the signal before the saucers land.">
+<meta property="og:url" content="https://jdmills-edu.github.io/cats-whisker/">
+<meta property="og:image" content="https://jdmills-edu.github.io/cats-whisker/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/jersey10.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=1">
+<!-- Every script carries a version, so Safari never mixes old and new files. Bump them all together (and in sw.js). -->
+<script type="importmap">{ "imports": { "./morse.js": "./morse.js?v=1", "./words.js": "./words.js?v=1", "./sprites.js": "./sprites.js?v=1" } }</script>
+</head>
+<body class="title">
+<canvas id="sky"></canvas>
+<div id="danger"></div>
+
+<main id="play" aria-label="Game">
+  <div id="field">
+    <div id="hud">
+      <div id="lives" role="img"><canvas id="lifeCat" width="11" height="9"></canvas><b id="livesN">9</b></div>
+      <div id="bar" role="img" aria-label="Sector progress"><i id="fill"></i><span id="goal"></span></div>
+      <button id="pause" class="round" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button>
+    </div>
+    <div id="pop" aria-live="polite"></div>
+  </div>
+  <div id="deck">
+    <div id="lcd">
+      <div id="screen"><div class="top"><span id="lcdL"></span><span id="meter"><i></i><i></i><i></i><i></i><i></i></span><span id="lcdR"></span></div><div id="copy" aria-live="off"></div></div>
+      <button id="again" class="round" aria-label="Hear it again"><svg viewBox="0 0 24 24"><path d="M19 12a7 7 0 1 1-2.2-5.1"/><path d="M19.5 3v4.6H15"/></svg></button>
+    </div>
+    <div id="keys"></div>
+  </div>
+</main>
+
+<section id="title">
+  <h1><span>Cat's</span><span class="big" id="logo"><i>W</i><i>H</i><i>I</i><i>S</i><i>K</i><i>E</i><i>R</i></span><small>Morse code by ear</small></h1>
+  <div id="stage"><p id="tapTune" class="pill">Tap to tune in</p></div>
+  <div class="dock">
+    <div class="card" id="pick">
+      <div id="nav"><button id="prevS" class="arrow" aria-label="Previous sector"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><p><b id="sName"></b><small id="sNum"></small></p><button id="nextS" class="arrow" aria-label="Next sector"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+      <div id="sNew"></div>
+    </div>
+    <button id="go" class="btn">Play</button>
+    <div class="row"><button id="endless" class="chip">Endless</button><button id="room" class="chip">Letters</button><button id="gear" class="round" aria-label="Settings"><svg viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></svg></button><button id="sound" class="round" aria-label="Music"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7"/><path class="off" d="M16.5 9.5l5 5M21.5 9.5l-5 5"/></svg></button></div>
+    <button id="a2hs" class="link" hidden>Put it on your Home Screen</button>
+  </div>
+</section>
+
+<section id="ask" class="sheet" hidden><div class="card">
+  <h2>How much Morse do you know?</h2>
+  <button class="opt" data-know="0"><b>None yet</b><span>Start with four letters</span></button>
+  <button class="opt" data-know="1"><b>Some letters</b><span>Every sector open, so start where you like</span></button>
+  <button class="opt" data-know="2"><b>I copy on the air</b><span>Straight to Endless, 25 words a minute</span></button>
+</div></section>
+
+<section id="learn" class="sheet" hidden><div class="card">
+  <h2 id="learnT"></h2><p id="learnP"></p>
+  <div id="learnKeys"></div>
+  <div class="mini"><i id="learnF"></i></div>
+  <button id="quiz" class="btn">Quiz me</button>
+  <button id="launch" class="chip">Skip to launch</button>
+</div></section>
+
+<section id="over" class="sheet" hidden><div class="card">
+  <h2 id="overT"></h2><div id="paws"></div>
+  <p class="huge"><b id="overN"></b><span id="overU"></span></p><p id="overP"></p>
+  <div id="overL"></div>
+  <button id="onward" class="btn"></button>
+  <div class="row"><button id="retry" class="chip">Play again</button><button id="home" class="chip">Home</button></div>
+</div></section>
+
+<section id="roomS" class="sheet" hidden><div class="card wide">
+  <h2>Letters</h2><p>Tap one to hear it. The bar shows how often you copy it.</p>
+  <div id="grid"></div><p id="gridP"></p>
+  <button id="drill" class="btn">Practice, no landing</button><button class="chip back">Home</button>
+</div></section>
+
+<section id="set" class="sheet" hidden><div class="card wide">
+  <h2>Settings</h2>
+  <div class="set" data-k="wpm"><p><b>Letter speed</b><span>How fast each letter is sent</span></p><div class="step"><button class="arrow" data-d="-1" aria-label="Slower">−</button><em></em><button class="arrow" data-d="1" aria-label="Faster">+</button></div></div>
+  <div class="set" data-k="eff"><p><b>Copy speed</b><span>Gaps between letters. Adjusts as you play</span></p><div class="step"><button class="arrow" data-d="-1" aria-label="Slower">−</button><em></em><button class="arrow" data-d="1" aria-label="Faster">+</button></div></div>
+  <div class="set" data-k="pitch"><p><b>Pitch</b><span>Pick whatever is easiest on your ears</span></p><div class="step"><button class="arrow" data-d="-1" aria-label="Lower">−</button><em></em><button class="arrow" data-d="1" aria-label="Higher">+</button></div></div>
+  <div class="set" data-k="rush"><p><b>Landing speed</b><span>How long the saucers give you</span></p><div class="step"><button class="arrow" data-d="-1" aria-label="Calmer">−</button><em></em><button class="arrow" data-d="1" aria-label="Quicker">+</button></div></div>
+  <label class="set"><p><b>Show dits and dahs</b><span>Off is better for training your ear</span></p><input type="checkbox" id="show"></label>
+  <label class="set"><p><b>Open every sector</b><span>Skip ahead whenever you like</span></p><input type="checkbox" id="openAll"></label>
+  <div class="row"><button id="wipe" class="chip">Reset progress</button><button class="chip back">Done</button></div>
+</div></section>
+
+<section id="pauseS" class="sheet" hidden><div class="card"><h2 id="pauseT">Paused</h2><button id="resume" class="btn">Keep going</button><button id="quit" class="chip">Home</button></div></section>
+
+<section id="help" class="sheet" hidden><div class="card"><h2>Put it on your Home Screen</h2>
+  <ol><li>Tap <b>Share</b> in Safari. On newer iPhones it is under the <b>•••</b> button.</li><li>Tap <b>Add to Home Screen</b>, then <b>Add</b>.</li></ol>
+  <p>It then opens full screen and works without a signal. The icon keeps its own progress, so add it before you get far.</p>
+  <button class="chip back">Got it</button></div></section>
+
+<script type="module" src="game.js?v=1"></script>
+</body>
+</html>
