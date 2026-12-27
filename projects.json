@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "projects": [
   {
    "id": "lanterns-of-selvane",
@@ -1082,7 +1082,7 @@
    ],
    "links": [],
    "upstream": null,
-   "last_activity": "2026-12-26",
+   "last_activity": "2026-12-27",
    "images": []
   },
   {
@@ -1155,6 +1155,28 @@
      "caption": "This page"
     }
    ]
+  },
+  {
+   "id": "cats-whisker",
+   "title": "Cats whisker",
+   "category": "tools",
+   "status": "active",
+   "started": "2026-12",
+   "retired": null,
+   "tagline": "A Morse code listening game with cat astronauts",
+   "body": "",
+   "stack": [
+    "JavaScript"
+   ],
+   "links": [
+    {
+     "label": "Source",
+     "url": "https://github.com/jdmills-edu/cats-whisker"
+    }
+   ],
+   "upstream": null,
+   "last_activity": "2026-12-27",
+   "images": []
   },
   {
    "id": "gps-speedometer",
